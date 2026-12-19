@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 2 - Student Information Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 30px;
+            color: #222;
+        }
+
+        .table-wrapper {
+            max-width: 860px;
+            margin: 0 auto;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #ffffff;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        caption {
+            caption-side: top;
+            font-size: 1.35rem;
+            font-weight: bold;
+            margin-bottom: 12px;
+            text-align: left;
+            color: #1b365d;
+        }
+
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 10px 12px;
+            text-align: left;
+        }
+
+        thead th {
+            background-color: #1b365d;
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        tbody tr:hover {
+            background-color: #e2e8f0;
+        }
+
+        tfoot td {
+            background-color: #eef2f6;
+            font-weight: bold;
+        }
+
+        .center {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="table-wrapper">
+        <table>
+            <caption>Diploma in Computer Technology - Student Information</caption>
+            <thead>
+                <tr>
+                    <th class="center">Roll</th>
+                    <th>Student Name</th>
+                    <th>Department</th>
+                    <th class="center">Semester</th>
+                    <th>Email</th>
+                    <th class="center">CGPA</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="center">101</td>
+                    <td>Rafiqul Islam</td>
+                    <td>Computer Technology</td>
+                    <td class="center">3rd</td>
+                    <td>rafiqul.101@example.edu</td>
+                    <td class="center">3.78</td>
+                </tr>
+                <tr>
+                    <td class="center">102</td>
+                    <td>Nusrat Jahan</td>
+                    <td>Computer Technology</td>
+                    <td class="center">3rd</td>
+                    <td>nusrat.102@example.edu</td>
+                    <td class="center">3.92</td>
+                </tr>
+                <tr>
+                    <td class="center">103</td>
+                    <td>Tanvir Ahmed</td>
+                    <td>Computer Technology</td>
+                    <td class="center">3rd</td>
+                    <td>tanvir.103@example.edu</td>
+                    <td class="center">3.64</td>
+                </tr>
+                <tr>
+                    <td class="center">104</td>
+                    <td>Mst. Farhana Akter</td>
+                    <td>Computer Technology</td>
+                    <td class="center">3rd</td>
+                    <td>farhana.104@example.edu</td>
+                    <td class="center">3.85</td>
+                </tr>
+                <tr>
+                    <td class="center">105</td>
+                    <td>Sajib Mahmud</td>
+                    <td>Computer Technology</td>
+                    <td class="center">3rd</td>
+                    <td>sajib.105@example.edu</td>
+                    <td class="center">3.55</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="5">Total Students Listed</td>
+                    <td class="center">5</td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+
+</body>
+</html>
